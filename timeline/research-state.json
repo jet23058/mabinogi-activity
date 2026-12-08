@@ -217,5 +217,214 @@
     "digest": "ac819990a9c4ea016ba19e6b0795d3e1e85d43f530d2b427a994eb05b31e2146",
     "features": [],
     "twFingerprint": "f45d7f58db385ac94ee06f1f3a7ecc7bf7af1a00fe15349a7974b9a2f9998acc"
+  },
+  "https://mabinogi.nexon.com/page/news/notice_view.asp?id=4893973": {
+    "digest": "3e03e127cc607afc2888976a001c0c7fa83cbbbdb8cf4a0f4f212b6fcc0f6d46",
+    "features": [
+      {
+        "title": "G29《終幕的讚歌》第1部",
+        "category": "story",
+        "groupId": "g29-part1",
+        "existingId": null,
+        "releaseDate": "2026-12-10",
+        "quote": "2026년 12월 10일(목) 패치로 변경되는 항목을 안내드립니다. ◈ 메인스트림 G29 [종막의 찬가] 1부가 추가됩니다.",
+        "twSearchTerms": [
+          "G29",
+          "終幕的讚歌"
+        ]
+      },
+      {
+        "title": "角色資訊新增詳細能力值檢視",
+        "category": "minor",
+        "groupId": "detailed-character-stats",
+        "existingId": null,
+        "releaseDate": "2026-12-10",
+        "quote": "2026년 12월 10일(목) 패치로 변경되는 항목을 안내드립니다. ◈ [캐릭터 정보]의 [기본 정보] 탭에 세부 능력치 확인 옵션이 추가됩니다.",
+        "twSearchTerms": [
+          "角色資訊",
+          "詳細能力值"
+        ]
+      },
+      {
+        "title": "快捷鍵可指定滑鼠側鍵與滾輪鍵",
+        "category": "minor",
+        "groupId": "mouse-button-shortcuts",
+        "existingId": null,
+        "releaseDate": "2026-12-10",
+        "quote": "2026년 12월 10일(목) 패치로 변경되는 항목을 안내드립니다. ◈ 단축키 지정 가능 리스트에 마우스 버튼이 추가됩니다. - 마우스 측면 버튼 및 휠 버튼을 단축키로 지정하실 수 있습니다.",
+        "twSearchTerms": [
+          "快捷鍵",
+          "滑鼠側鍵",
+          "滾輪鍵"
+        ]
+      },
+      {
+        "title": "轉生時可保留角色體型",
+        "category": "minor",
+        "groupId": "rebirth-body-shape-retention",
+        "existingId": null,
+        "releaseDate": "2026-12-10",
+        "quote": "2026년 12월 10일(목) 패치로 변경되는 항목을 안내드립니다. ◈ 환생 시 체형을 유지할 수 있는 옵션이 추가됩니다.",
+        "twSearchTerms": [
+          "轉生",
+          "體型保留"
+        ]
+      },
+      {
+        "title": "轉生後保留已遺忘技能的技能欄位置",
+        "category": "minor",
+        "groupId": "preserve-forgotten-skill-slots",
+        "existingId": null,
+        "releaseDate": "2026-12-10",
+        "quote": "2026년 12월 10일(목) 패치로 변경되는 항목을 안내드립니다. ◈ 환생 등으로 인해 스킬 슬롯에 등록된 스킬을 잊게 되더라도 해당 스킬의 슬롯이 유지되도록 개선됩니다.",
+        "twSearchTerms": [
+          "技能欄",
+          "轉生",
+          "技能位置"
+        ]
+      },
+      {
+        "title": "技能說明顯示依角色能力計算的效果數值",
+        "category": "minor",
+        "groupId": "character-based-skill-value-display",
+        "existingId": null,
+        "releaseDate": "2026-12-10",
+        "quote": "2026년 12월 10일(목) 패치로 변경되는 항목을 안내드립니다. ◈ 스킬 설명에 표시되는 대미지 배율, 회복량, 음악 버프 수치가 내 캐릭터 기준 결과값으로 표시됩니다.",
+        "twSearchTerms": [
+          "技能說明",
+          "傷害倍率",
+          "回復量",
+          "音樂增益"
+        ]
+      },
+      {
+        "title": "音樂增益分享可設定僅給予隊伍成員",
+        "category": "minor",
+        "groupId": "party-only-music-buffs",
+        "existingId": null,
+        "releaseDate": "2026-12-10",
+        "quote": "2026년 12월 10일(목) 패치로 변경되는 항목을 안내드립니다. ◈ [음악 버프 공유 설정] UI에서 파티원에게만 버프를 부여할 수 있는 옵션이 추가됩니다.",
+        "twSearchTerms": [
+          "音樂增益",
+          "隊伍成員"
+        ]
+      },
+      {
+        "title": "新增隱藏其他玩家回音人偶的設定",
+        "category": "minor",
+        "groupId": "hide-other-echo-marionettes",
+        "existingId": null,
+        "releaseDate": "2026-12-10",
+        "quote": "2026년 12월 10일(목) 패치로 변경되는 항목을 안내드립니다. ◈ 다른 유저의 [에코 마리오네트]를 화면에 표시하지 않도록 설정할 수 있는 기능이 추가됩니다.",
+        "twSearchTerms": [
+          "回音人偶",
+          "顯示設定"
+        ]
+      },
+      {
+        "title": "按住技能快捷鍵可立即重複施放技能",
+        "category": "minor",
+        "groupId": "hold-to-repeat-skills",
+        "existingId": null,
+        "releaseDate": "2026-12-10",
+        "quote": "2026년 12월 10일(목) 패치로 변경되는 항목을 안내드립니다. ◈ 스킬 키를 누르고 있으면 대상 스킬이 즉시 반복 발동되는 기능이 추가됩니다.",
+        "twSearchTerms": [
+          "技能",
+          "按住快捷鍵",
+          "重複施放"
+        ]
+      },
+      {
+        "title": "拍賣場新增細部選項搜尋與預覽改善",
+        "category": "minor",
+        "groupId": "auction-search-preview-improvements",
+        "existingId": null,
+        "releaseDate": "2026-12-10",
+        "quote": "2026년 12월 10일(목) 패치로 변경되는 항목을 안내드립니다. ◈ [경매장] 내 세부검색 기능이 추가됩니다. - [설치물]->[낭만농장/달빛섬]->[세부 옵션 검색] 기능 내 세부옵션 검색 기능이 추가됩니다.",
+        "twSearchTerms": [
+          "拍賣場",
+          "細部選項搜尋",
+          "預覽"
+        ]
+      },
+      {
+        "title": "派對自動配對進入的喀輪巴斯、格倫貝爾納改為一般入場規格",
+        "category": "major",
+        "groupId": "matchmaking-dungeon-normal-rules",
+        "existingId": null,
+        "releaseDate": "2026-12-10",
+        "quote": "2026년 12월 10일(목) 패치로 변경되는 항목을 안내드립니다. ◈ [파티 자동 매칭]으로 입장한 [크롬 바스], [글렌 베르나] 던전의 사양이 일반 입장과 동일하게 변경됩니다.",
+        "twSearchTerms": [
+          "喀輪巴斯",
+          "格倫貝爾納",
+          "派對自動配對"
+        ]
+      },
+      {
+        "title": "新增名匠壓軸甜點，可為祭典料理附加1%額外傷害效果",
+        "category": "minor",
+        "groupId": "master-chef-finale-dessert",
+        "existingId": null,
+        "releaseDate": "2026-12-10",
+        "quote": "2026년 12월 10일(목) 패치로 변경되는 항목을 안내드립니다. ◈ 식품제조 명장 전용 신규 요리 [명장의 피날레 디저트]가 추가됩니다.",
+        "twSearchTerms": [
+          "名匠壓軸甜點",
+          "祭典料理",
+          "額外傷害"
+        ]
+      },
+      {
+        "title": "生產製作前可預覽裝備能力值範圍",
+        "category": "minor",
+        "groupId": "preview-crafted-equipment-stats",
+        "existingId": null,
+        "releaseDate": "2026-12-10",
+        "quote": "2026년 12월 10일(목) 패치로 변경되는 항목을 안내드립니다. ◈ 생산 스킬로 제작할 수 있는 장비 아이템의 능력치 범위가 제작 전 미리 표시됩니다.",
+        "twSearchTerms": [
+          "生產技能",
+          "裝備能力值範圍",
+          "製作預覽"
+        ]
+      },
+      {
+        "title": "人偶背包新增탈틴 농장道具自動拾取與分類",
+        "category": "minor",
+        "groupId": "taltn-farm-pet-bag-support",
+        "existingId": null,
+        "releaseDate": "2026-12-10",
+        "quote": "2026년 12월 10일(목) 패치로 변경되는 항목을 안내드립니다. ◈ 인형 가방에 [탈틴 농장] 관련 기능이 추가됩니다.",
+        "twSearchTerms": [
+          "탈틴 농장",
+          "人偶背包",
+          "自動拾取"
+        ]
+      },
+      {
+        "title": "地下城裝備背包可直接拆解裝備",
+        "category": "minor",
+        "groupId": "dungeon-equipment-inventory-disassembly",
+        "existingId": null,
+        "releaseDate": "2026-12-10",
+        "quote": "2026년 12월 10일(목) 패치로 변경되는 항목을 안내드립니다. ◈ 던전 장비 인벤토리에서 장비 해체를 바로 이용할 수 있도록 개선됩니다.",
+        "twSearchTerms": [
+          "地下城裝備背包",
+          "裝備拆解"
+        ]
+      },
+      {
+        "title": "新增페러시우스單手斧與治癒魔杖",
+        "category": "minor",
+        "groupId": "perseus-one-handed-axe-healing-wand",
+        "existingId": null,
+        "releaseDate": "2026-12-10",
+        "quote": "2026년 12월 10일(목) 패치로 변경되는 항목을 안내드립니다. ◈ [페러시우스] 시리즈에 한손 도끼, 힐링 원드 아이템이 추가됩니다.",
+        "twSearchTerms": [
+          "페러시우스",
+          "單手斧",
+          "治癒魔杖"
+        ]
+      }
+    ],
+    "twFingerprint": "ff9568fdaa753238a2ac54e5d97ec9b9d6604155465d38d9b7a809f1935df622"
   }
 }
