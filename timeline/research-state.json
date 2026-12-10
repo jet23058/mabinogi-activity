@@ -426,5 +426,10 @@
       }
     ],
     "twFingerprint": "ba23bf8f03dc8f934d6a4083d945027f04ef3ba739240681821b5e0221e1e7fe"
+  },
+  "https://mabinogi.nexon.com/page/news/notice_view.asp?id=4893987": {
+    "digest": "2a8e918115ce3a6902cff830b4d0a8fa567e676cebb9213cd67e339a902881fc",
+    "features": [],
+    "twFingerprint": "9edb8c2aa3e1db67c49626b0ce41bd0e7818d4fb73fd7a124eddad91e73dcb8d"
   }
 }
