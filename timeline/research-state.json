@@ -388,5 +388,37 @@
     "digest": "2a8e918115ce3a6902cff830b4d0a8fa567e676cebb9213cd67e339a902881fc",
     "features": [],
     "twFingerprint": "2d1878387df0abd747e7a937c509cd1f9c6ae7d1b4d716766de33d2e0ae82e7c"
+  },
+  "https://mabinogi.nexon.com/page/news/notice_view.asp?id=4893994": {
+    "digest": "3889ca2adfba79b49cd6e0385ea82207bcb852ee3881391429dd09334df6be07",
+    "features": [
+      {
+        "title": "索爾卡核心商店新增 페러시우스 클리브 액스、페러시우스 솔레이싱 원드",
+        "category": "minor",
+        "groupId": null,
+        "existingId": null,
+        "releaseDate": "2026-12-17",
+        "quote": "2026년 12월 17일(목) 패치로 변경되는 항목을 안내드립니다. NPC [소르카] 코어 상점에 [페러시우스 클리브 액스], [페러시우스 솔레이싱 원드]가 추가됩니다.",
+        "twSearchTerms": [
+          "索爾卡 核心商店",
+          "페러시우스 클리브 액스",
+          "페러시우스 솔레이싱 원드"
+        ]
+      },
+      {
+        "title": "聖詠者地下城結束後保留音樂增益",
+        "category": "minor",
+        "groupId": null,
+        "existingId": null,
+        "releaseDate": "2026-12-17",
+        "quote": "2026년 12월 17일(목) 패치로 변경되는 항목을 안내드립니다. 던전을 클리어하거나 실패한 뒤 퇴장할 때는 [세인트 바드] 아르카나의 음악 버프가 해제되지 않도록 변경됩니다.",
+        "twSearchTerms": [
+          "聖詠者 音樂增益",
+          "세인트 바드 음악 버프",
+          "地下城離場 音樂增益"
+        ]
+      }
+    ],
+    "twFingerprint": "dbff5993fa25681cf52752dcc8571404a7ddd7893ee9b6095baae4e597b2736f"
   }
 }
