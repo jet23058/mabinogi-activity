@@ -390,35 +390,83 @@
     "twFingerprint": "2d1878387df0abd747e7a937c509cd1f9c6ae7d1b4d716766de33d2e0ae82e7c"
   },
   "https://mabinogi.nexon.com/page/news/notice_view.asp?id=4893994": {
-    "digest": "3889ca2adfba79b49cd6e0385ea82207bcb852ee3881391429dd09334df6be07",
+    "digest": "d801a9e021f1d6e60a91be9dadda56e4c175b1b7c17ff48369317f4620ede773",
     "features": [
       {
-        "title": "索爾卡核心商店新增 페러시우스 클리브 액스、페러시우스 솔레이싱 원드",
+        "title": "임프의 악몽（小鬼的惡夢）新增簡單難度",
         "category": "minor",
-        "groupId": null,
+        "groupId": "imp-nightmare-easy-mode",
         "existingId": null,
         "releaseDate": "2026-12-17",
-        "quote": "2026년 12월 17일(목) 패치로 변경되는 항목을 안내드립니다. NPC [소르카] 코어 상점에 [페러시우스 클리브 액스], [페러시우스 솔레이싱 원드]가 추가됩니다.",
+        "quote": "2026년 12월 17일(목) 패치로 변경되는 항목을 안내드립니다. / [임프의 악몽]에 [쉬움] 난이도가 추가됩니다.",
         "twSearchTerms": [
-          "索爾卡 核心商店",
-          "페러시우스 클리브 액스",
-          "페러시우스 솔레이싱 원드"
+          "임프의 악몽 쉬움 난이도",
+          "小鬼的惡夢 簡單難度"
         ]
       },
       {
-        "title": "聖詠者地下城結束後保留音樂增益",
+        "title": "임프의 악몽（小鬼的惡夢）新增裝備回收換金",
         "category": "minor",
-        "groupId": null,
+        "groupId": "imp-nightmare-equipment-turn-in",
         "existingId": null,
         "releaseDate": "2026-12-17",
-        "quote": "2026년 12월 17일(목) 패치로 변경되는 항목을 안내드립니다. 던전을 클리어하거나 실패한 뒤 퇴장할 때는 [세인트 바드] 아르카나의 음악 버프가 해제되지 않도록 변경됩니다.",
+        "quote": "2026년 12월 17일(목) 패치로 변경되는 항목을 안내드립니다. / [임프의 악몽] 던전 시작 지점에 있는 [바람잡이 임프]에게 [장비 반납하기] 선택지가 추가됩니다.",
         "twSearchTerms": [
-          "聖詠者 音樂增益",
-          "세인트 바드 음악 버프",
-          "地下城離場 音樂增益"
+          "임프의 악몽 장비 반납하기",
+          "小鬼的惡夢 裝備回收 金幣"
+        ]
+      },
+      {
+        "title": "임프의 악몽（小鬼的惡夢）新增十字弓與太陽和月亮之劍強化",
+        "category": "minor",
+        "groupId": "imp-nightmare-weapon-enhancements",
+        "existingId": null,
+        "releaseDate": "2026-12-17",
+        "quote": "2026년 12월 17일(목) 패치로 변경되는 항목을 안내드립니다. / [임프의 악몽]에서 [석궁], [태양과 달의 검]도 강화 가능하도록 개선됩니다.",
+        "twSearchTerms": [
+          "임프의 악몽 석궁 태양과 달의 검 강화",
+          "小鬼的惡夢 十字弓 太陽和月亮之劍 強化"
+        ]
+      },
+      {
+        "title": "임프의 악몽（小鬼的惡夢）房間戰鬥結束時移除怪物施加的減益",
+        "category": "minor",
+        "groupId": "imp-nightmare-debuff-removal",
+        "existingId": null,
+        "releaseDate": "2026-12-17",
+        "quote": "2026년 12월 17일(목) 패치로 변경되는 항목을 안내드립니다. / [임프의 악몽]에서 전투가 종료되면 몬스터에게 받은 해로운 상태 효과가 제거되도록 개선됩니다.",
+        "twSearchTerms": [
+          "임프의 악몽 해로운 상태 효과 제거",
+          "小鬼的惡夢 移除減益"
+        ]
+      },
+      {
+        "title": "技能連續發動與指定目標立即發動設定改善",
+        "category": "major",
+        "groupId": "skill-activation-controls",
+        "existingId": null,
+        "releaseDate": "2026-12-17",
+        "quote": "2026년 12월 17일(목) 패치로 변경되는 항목을 안내드립니다. / [키다운 시 스킬 연속 발동] 사용 시 다음 내용이 개선됩니다. / [대상에게 즉시 스킬 발동]을 환경설정에서 다시 설정할 수 있도록 추가됩니다.",
+        "twSearchTerms": [
+          "키다운 시 스킬 연속 발동",
+          "대상에게 즉시 스킬 발동",
+          "技能連續發動 設定",
+          "指定目標立即發動"
+        ]
+      },
+      {
+        "title": "聖詠者地下城通關或失敗離場時保留音樂增益",
+        "category": "minor",
+        "groupId": "saint-bard-dungeon-buff-retention",
+        "existingId": null,
+        "releaseDate": "2026-12-17",
+        "quote": "2026년 12월 17일(목) 패치로 변경되는 항목을 안내드립니다. / 던전을 클리어하거나 실패한 뒤 퇴장할 때는 [세인트 바드] 아르카나의 음악 버프가 해제되지 않도록 변경됩니다.",
+        "twSearchTerms": [
+          "세인트 바드 음악 버프 던전 퇴장",
+          "聖詠者 音樂增益 地下城離場"
         ]
       }
     ],
-    "twFingerprint": "bc8559b4db898ad4d54f44ee9fce82bae926f1c8de9a8673ab3e703edc46012c"
+    "twFingerprint": "29444b3a0ea69539f70eff9ab0e29bab4badd57d3a281007360f38a1b19fe5c4"
   }
 }
